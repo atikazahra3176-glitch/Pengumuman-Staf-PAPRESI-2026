@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengumuman Staf PAPRESI 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <h1>Pengumuman Staf PAPRESI 2026</h1>
+        <p>Masukkan nama lengkap untuk melihat hasil seleksi staf.</p>
+      </div>
+    </header>
+
+    <main class="content">
+      <section id="searchPage" class="page-step">
+        <div class="search-card">
+          <label for="nameInput">Nama lengkap</label>
+          <div class="input-row">
+            <input id="nameInput" type="text" placeholder="Contoh: Naya Aulia Nisa Rizqita" />
+            <button id="checkButton" type="button">Cek Pengumuman</button>
+          </div>
+          <p class="helper-text">Data diambil dari daftar internal staf. Pastikan penulisan nama sama persis.</p>
+        </div>
+      </section>
+
+      <section id="resultPage" class="page-step hidden">
+        <div class="result-header">
+          <button id="backButton" class="ghost-button" type="button">Kembali</button>
+          <div>
+            <h2>Hasil Pengumuman</h2>
+            <p>Hasil seleksi staf PAPRESI 2026 ditampilkan di bawah.</p>
+          </div>
+        </div>
+
+        <div class="result-card">
+          <div class="status-line">
+            <span id="statusBadge" class="status-badge"></span>
+          </div>
+          <div class="result-details">
+            <div><span class="detail-label">Nama:</span> <span id="resultName"></span></div>
+            <div><span class="detail-label">Divisi:</span> <span id="resultDivisi"></span></div>
+            <div><span class="detail-label">Sub Divisi:</span> <span id="resultSubdivisi"></span></div>
+            <div><span class="detail-label">Jabatan:</span> <span id="resultJabatan"></span></div>
+            <div><span class="detail-label">Keterangan:</span> <span id="resultKeterangan"></span></div>
+          </div>
+          <div id="groupSection" class="group-section hidden">
+            <p>Silakan bergabung dengan grup WhatsApp divisi:</p>
+            <a id="groupLink" href="#" target="_blank" rel="noopener">Masuk Grup WhatsApp</a>
+          </div>
+          <div id="notFoundSection" class="notfound-section hidden">
+            <p>Nama tidak ditemukan di daftar. Coba periksa kembali penulisan nama atau hubungi panitia.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
